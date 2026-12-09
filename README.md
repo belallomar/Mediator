@@ -8,10 +8,10 @@ Mediator is a desktop application for managing doctor–patient records. It prov
 - **Role-based login.** Users sign in with an email and password and select their role (Patient, Doctor, or Administrator) on the login screen.
 - **Patient account creation.** Doctors can register a new patient by entering name, age, gender, phone number, and email, then clicking 
 **Create**.
-- **Patient search.** Doctors search by name and choose whether to search across patients or diseases. Matching records appear in a results table with each patient's name and ID.!
+- **Patient search.** Doctors search by name and choose whether to search across patients or diseases. Matching records appear in a results table with each patient's name and ID.
 - **Patient profile.** Selecting a result opens a profile page showing the patient's name, ID, gender, age, phone, and email, with **Add** and **Remove** actions.
-- **Medication and disease lookup.** Doctors can search by disease. Results list the medication, its effective alternatives, known drug conflicts, and the disease it is used for.!
-- **Patient view.** Patients see their own profile and a table of their diseases, medicines, and sensitivities.![alt text](06-patient-dashboard.png)
+- **Medication and disease lookup.** Doctors can search by disease. Results list the medication, its effective alternatives, known drug conflicts, and the disease it is used for.
+- **Patient view.** Patients see their own profile and a table of their diseases, medicines, and sensitivities.
 
 ---
 
