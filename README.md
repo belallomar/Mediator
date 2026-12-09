@@ -1,8 +1,6 @@
 # Mediator
 Mediator is a desktop application for managing doctor–patient records. It provides separate login paths for **doctors**, **patients**, and **administrators**, lets doctors create and look up patient accounts, and gives doctors a drug-information lookup that shows medications, their effective alternatives, known conflicts, and the diseases they treat.
 
-This README is based on a screen recording of the application (about 3 minutes, silent, 1920×1080).
-
 ---
 
 ## Features
