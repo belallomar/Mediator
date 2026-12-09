@@ -35,8 +35,8 @@ This README is based on a screen recording of the application (about 3 minutes, 
 ### Prerequisites
 
 - Windows 10 or later
-- *[Add the runtime or framework required, for example .NET version, Python version, or Java version]*
-- *[Add the database system and version, if any]*
+- .NET
+- SQLserver2024
 
 ### Installation
 
@@ -45,23 +45,7 @@ This README is based on a screen recording of the application (about 3 minutes, 
 git clone <repository-url>
 cd mediator
 
-# Install dependencies
-<install command>
-```
 
-### Configuration
-
-*[Describe any configuration files, environment variables, or database connection strings here.]*
-
-### Running the Application
-
-```bash
-<run command>
-```
-
----
-
-## Usage
 
 ### Doctor
 
@@ -78,27 +62,8 @@ cd mediator
 ### Administrator
 
 1. Check **Administrator** on the login screen and sign in.
-   *(The administrator-specific screens are not shown in the demo. Add details here once they are documented.)*
 
----
 
-## Project Structure
-
-*[Replace with the actual folder layout, for example:]*
-
-```
-mediator/
-├── src/
-│   ├── login/
-│   ├── doctor/
-│   ├── patient/
-│   └── admin/
-├── assets/
-│   └── images/
-└── README.md
-```
-
----
 
 ## Roadmap
 
@@ -115,12 +80,3 @@ Contributions are welcome. Please fork the repository, create a feature branch, 
 
 ---
 
-## License
-
-*[Specify the license, for example MIT.]*
-
----
-
-## Acknowledgments
-
-- *[Credit any libraries, icons, or images used. The login screen uses a stock photograph that may require attribution or a license.]*
